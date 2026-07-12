@@ -13,7 +13,10 @@ mnBtn.addEventListener("click",function(){
     document.getElementById("mnInput").value=""
     let effacer=document.createElement("button")
     li.appendChild(effacer)
-    effacer.style.borderRadius="10px"
-    effacer.style.background="red"
-    effacer.style.width="10px"
+    
+    effacer.textContent="❌"
+    effacer.borderRadius="10 px"
+    effacer.addEventListener("click",()=>{
+    li.remove()
+    })
 })
