@@ -15,7 +15,7 @@ mnBtn.addEventListener("click",function(){
     li.appendChild(effacer)
     
     effacer.textContent="❌"
-    effacer.borderRadius="10 px"
+    effacer.style.borderRadius="10 px"
     effacer.addEventListener("click",()=>{
     li.remove()
     })
