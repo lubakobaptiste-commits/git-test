@@ -1,0 +1,9 @@
+body{
+    background-color: aqua;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    font-style: italic;
+    justify-content: center;
+    display: flex;
+    margin-top: 50px;
+}
